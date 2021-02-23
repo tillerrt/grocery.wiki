@@ -1,1 +1,1 @@
-Here is my new diagram!
+![](https://raw.githubusercontent.com/tillerrt/grocery/main/pics/use-case-2.png)Here is my new diagram!

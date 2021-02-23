@@ -1,7 +1,7 @@
 # Project documentation for the Grocery App
 
 [Functional Requirements Document](https://github.com/tillerrt/grocery/wiki/Functional-Requirements-Document)
-![](https://raw.githubusercontent.com/tillerrt/grocery/main/pics/use-case-1-functional.png)
+
 
 [Non-Functional Requirements Document](https://github.com/tillerrt/grocery/wiki/Non-Functional-Requirements)
 
